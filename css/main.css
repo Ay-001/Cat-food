@@ -468,3 +468,22 @@ a.primary-cta {
         }
     }
 } 
+
+/* My ows css */
+.whatweoffer{
+    display: flex;
+    background: black;
+}
+
+.svgcontainer{
+    background-color: #e20808;
+    padding: 10px;
+}
+
+.maincont{
+    width: auto;
+}
+
+.box{
+    display: flex;
+}
